@@ -6,7 +6,7 @@ image:
   focal_point: 'top'
 ---
 
-Our paper on autoregressive pre-training for heterogeneous mmWave radar perception has been published by **Expert Systems with Applications** - July 29, 2026.
+Our paper on autoregressive pre-training for heterogeneous mmWave radar perception has been published in **Expert Systems with Applications** - July 29, 2026.
 
 <!--more-->
 ---

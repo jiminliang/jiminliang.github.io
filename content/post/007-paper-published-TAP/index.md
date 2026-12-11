@@ -1,11 +1,11 @@
 ---
-title: Paper published by IEEE Transactions on Antennas and Propagation 
+title: Paper published in IEEE Transactions on Antennas and Propagation 
 date: 2026-02-28
 image:
   focal_point: 'top'
 ---
 
-Our paper on 3D Surrogate Model for Electromagnetic Scattering Computation has been published by **[IEEE Transactions on Antennas and Propagation](https://ieeexplore.ieee.org/document/11412392)** - February 28, 2026. 
+Our paper on 3D Surrogate Model for Electromagnetic Scattering Computation has been published in **[IEEE Transactions on Antennas and Propagation](https://ieeexplore.ieee.org/document/11412392)** - February 28, 2026. 
 
 <!--more-->
 
