@@ -11,7 +11,7 @@ sections:
       # text: |-
       #   Please leave a message if you have any questions.
       email: jiminliang AT gmail.com, jimleung AT mail.xidian.edu.cn
-      phone: +86-29-88202251
+      # phone: +86-29-88202251
       address:
         street: 2 South Taibai Road, P.O.Box 131, Xidian University
         city: Xi'an
@@ -20,8 +20,8 @@ sections:
         country: China
         country_code: CN
       coordinates:
-        latitude: '34.235936'
-        longitude: '108.913672'
+        latitude: '34.23433'
+        longitude: '108.9162'
       # directions: Office 234, the administration building.
       # office_hours:
       #   - 'Monday 10:00 to 13:00'
